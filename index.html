@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d16">
+<title>KGL Bug Hunting Academy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">K</span><span>KGL <b>ACADEMY</b><small>BUG HUNTING LABS</small></span></a>
+  <nav><a href="#learn">Belajar</a><a href="#labs">Labs</a><a href="#progress">Progress</a></nav>
+  <button class="mobile-menu" id="menuBtn" aria-label="Buka menu">☰</button>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy"><div class="eyebrow"><i></i> WEB SECURITY TRAINING PLATFORM</div>
+    <h1>Learn. Hunt.<br><span>Understand.</span></h1>
+    <p>Belajar keamanan aplikasi web lewat materi ringkas, challenge interaktif, hint bertahap, dan lab simulasi yang berjalan langsung di browser.</p>
+    <div class="hero-actions"><a class="btn primary" href="#labs">Mulai latihan <b>→</b></a><a class="btn ghost" href="#learn">Lihat materi</a></div>
+    <div class="hero-note">100% static · Tanpa akun · Progress tersimpan di perangkat</div>
+  </div>
+  <div class="hero-panel"><div class="terminal-head"><span></span><span></span><span></span><label>kgl-lab / status</label></div>
+    <div class="terminal-body"><p class="muted">$ academy --status</p><p><em>●</em> Learning modules <strong>ONLINE</strong></p><p><em>●</em> Browser labs <strong>READY</strong></p><p><em>●</em> Progress storage <strong>LOCAL</strong></p><div class="terminal-line">$ <span class="cursor">_</span></div></div>
+    <div class="panel-foot"><span>YOUR NEXT SKILL STARTS HERE</span><b>01 / 05</b></div>
+  </div>
+</section>
+<section class="stats">
+ <div><strong id="statLabs">5</strong><span>Practice labs</span></div><div><strong id="statSolved">0</strong><span>Labs solved</span></div><div><strong id="statLessons">10</strong><span>Learning modules</span></div><div><strong id="statPct">0%</strong><span>Academy progress</span></div>
+</section>
+<section id="learn" class="section">
+ <div class="section-head"><div><div class="eyebrow">BUILD YOUR FOUNDATION</div><h2>Learning path</h2><p>Pelajari konsepnya dulu, lalu uji pemahamanmu di lab.</p></div><span class="section-count">01 — 10</span></div>
+ <div class="lesson-grid" id="lessonGrid"></div>
+</section>
+<section id="labs" class="section labs-section">
+ <div class="section-head"><div><div class="eyebrow">HANDS-ON PRACTICE</div><h2>Browser-based labs</h2><p>Semua target adalah aplikasi dummy lokal. Tidak ada request ke website eksternal.</p></div><span class="section-count">CHALLENGES</span></div>
+ <div class="lab-layout"><aside class="lab-list" id="labList"></aside><article class="lab-workspace" id="labWorkspace"></article></div>
+</section>
+<section id="progress" class="section progress-section">
+ <div class="section-head"><div><div class="eyebrow">YOUR LEARNING RECORD</div><h2>Progress & achievements</h2><p>Data disimpan di LocalStorage browser ini saja.</p></div><button class="btn ghost small" id="resetProgress">Reset progress</button></div>
+ <div class="progress-card"><div class="progress-top"><div><span class="muted">TOTAL COMPLETION</span><h3 id="progressLabel">0% complete</h3></div><div class="big-percent" id="bigPercent">0%</div></div><div class="progress-track"><span id="progressBar"></span></div><div class="achievement-grid" id="achievements"></div></div>
+</section>
+</main>
+<footer><div class="brand"><span class="brand-mark">K</span><span>KGL <b>ACADEMY</b><small>BUG HUNTING LABS</small></span></div><p>Belajar secara etis. Praktik hanya pada sistem milik sendiri atau yang memiliki izin.</p><span class="footer-copy">© 2026 KGL Bug Hunting Academy</span></footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
